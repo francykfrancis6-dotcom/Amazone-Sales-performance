@@ -8,13 +8,15 @@ Dataset: Amazon Sale Report.xlsx
 Period: March 31 – June 29, 2022
 
 Introduction 
- E-commerce has become an important part of the modern retail industry, generating large volumes of transactional data every day. Analyzing this data helps businesses understand sales performance, product demand, customer purchasing patterns, and operational efficiency. 
+
+E-commerce has become an important part of the modern retail industry, generating large volumes of transactional data every day. Analyzing this data helps businesses understand sales performance, product demand, customer purchasing patterns, and operational efficiency. 
 This project, Amazon Sales Performance & Business Intelligence Analysis, focuses on analyzing Amazon sales transaction data using Microsoft Power BI. The main objective is to transform raw sales data into meaningful business insights through data cleaning, exploratory data analysis, interactive visualizations, and dashboard development. 
 The project examines different aspects of sales performance, including revenue trends, product category performance, geographical sales distribution, order status, cancellations, fulfilment methods, shipping services, and B2B versus B2C sales. 
 Power BI is used to develop interactive dashboards that allow users to explore sales information through charts, KPIs, filters, and comparative analysis. 
 The ultimate goal is to identify important business patterns, highlight operational challenges, and provide data-driven recommendations that can support better business decision-making.
  
 Project objectives 
+
 1 Analyze overall sales performance. 
 2 Identify top-performing product categories. 
 3 Evaluate monthly and daily sales trends. 
@@ -29,46 +31,48 @@ Project objectives
 Dataset description 
 Dataset information			Details
 Dataset name Amazon 			Sale Report 
-File format                                                                  Excel (.xlsx) 
-Total records                                                             128,808 
-Unique orders                                                           120,229 
-Total recorded amount                                         Approximately ₹8.35 crore 
-Total quantity                                                             116,496 
+File format                     Excel (.xlsx) 
+Total records                   128,808 
+Unique orders                   120,229 
+Total recorded amount           Approximately ₹8.35 crore 
+Total quantity                  116,496 
 Reporting period 				March–June 2022 
 Product categories 				9 
 Product sizes 					11 
-Geographical coverage                                        State, city and postal code 
-Primary tool                                                               Power BI
+Geographical coverage           State, city and postal code 
+Primary tool                    Power BI
 
 
 Dataset column groups
 
-Group 					Columns 
+Group 					        Columns 
 
 Order information  				Order ID, Date, Status
-Product information 				Category, Size, Qty, Amount
+Product information 		    Category, Size, Qty, Amount
 Fulfilment information 			Fulfilment, fulfilled-by
 Shipping information 			ship-service-level, Courier Status
-Geographical information 			ship-city, ship-state, ship-country,
-ship-postal-code
-Customer classification 			B2B
-Sales channel 				Sales Channel
+Geographical information 		ship-city, ship-state, ship-country,ship-postal-code
+Customer classification 		B2B
+Sales channel 				    Sales Channel
 
 
 
 Important observations from workbook: 
+
 •	12,792 records have zero quantity. 
 •	18,311 records have cancelled status. 
 •	Only 871 records have B2B = TRUE. 
 •	There are 128,808 records but 120,229 unique order IDs.
 
 Dashboard development
+
 •	Sales Overview
 •	Product and size
 •	Sales by Location
 •	Order and fulfilment
 
 Key business insights
+
 Insight to investigate 				Business importance
 
 Highest-revenue product category 		              Product strategy
