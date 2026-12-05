@@ -48,12 +48,19 @@ File format                     Excel (.xlsx)
 Total records                   128,808 
 
 Unique orders                   120,229 
+
 Total recorded amount           Approximately ₹8.35 crore 
+
 Total quantity                  116,496 
+
 Reporting period 				March–June 2022 
+
 Product categories 				9 
+
 Product sizes 					11 
+
 Geographical coverage           State, city and postal code 
+
 Primary tool                    Power BI
 
 
@@ -62,12 +69,19 @@ Dataset column groups
 Group 					        Columns 
 
 Order information  				Order ID, Date, Status
+
 Product information 		    Category, Size, Qty, Amount
+
 Fulfilment information 			Fulfilment, fulfilled-by
+
 Shipping information 			ship-service-level, Courier Status
+
 Geographical information 		ship-city, ship-state, ship-country,ship-postal-code
+
 Customer classification 		B2B
+
 Sales channel 				    Sales Channel
+
 
 
 
