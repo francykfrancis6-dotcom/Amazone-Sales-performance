@@ -22,15 +22,23 @@ Project objectives
 2 Identify top-performing product categories. 
 
 3 Evaluate monthly and daily sales trends. 
+
 4 Analyze sales across states and cities. 
+
 5 Examine order status and cancellation patterns. 
+
 6 Compare Amazon and Merchant fulfilment. 
+
 7 Analyze shipping service performance. 
+
 8 Compare B2B and B2C transactions. 
-9 Identify product size and quantity patterns. 
+
+9 Identify product size and quantity patterns.
+
 10 Develop interactive Power BI dashboards.
 
 Dataset description 
+
 Dataset information			Details
 Dataset name Amazon 			Sale Report 
 File format                     Excel (.xlsx) 
