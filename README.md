@@ -40,9 +40,13 @@ Project objectives
 Dataset description 
 
 Dataset information			Details
+
 Dataset name Amazon 			Sale Report 
-File format                     Excel (.xlsx) 
+
+File format                     Excel (.xlsx)
+
 Total records                   128,808 
+
 Unique orders                   120,229 
 Total recorded amount           Approximately ₹8.35 crore 
 Total quantity                  116,496 
