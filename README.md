@@ -18,7 +18,9 @@ The ultimate goal is to identify important business patterns, highlight operatio
 Project objectives 
 
 1 Analyze overall sales performance. 
+
 2 Identify top-performing product categories. 
+
 3 Evaluate monthly and daily sales trends. 
 4 Analyze sales across states and cities. 
 5 Examine order status and cancellation patterns. 
