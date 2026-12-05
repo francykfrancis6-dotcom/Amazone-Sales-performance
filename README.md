@@ -84,6 +84,7 @@ Lowest-revenue product category 		              Product improvement
  Amazon vs Merchant performance		               Fulfilment strategy
 
 Business recommendations
+
 Analysis finding				Possible recommendation                                                     
 High-performing category 			Maintain sufficient stock and monitor 
 						demand
@@ -98,6 +99,7 @@ Shipping service differences 		Evaluate service-level performance
 B2B sales opportunities 			Explore business customer growth
 	
 Project limitations 
+
 Include these limitations: 
 1. The dataset covers approximately three months only. 
 2. Customer IDs are unavailable, preventing customer retention analysis. 
@@ -108,6 +110,7 @@ Include these limitations:
 7. The amount field includes records with different order statuses and should not automatically be treated as realized revenue.
 
 Conclusion 
+
 The Amazon Sales Performance and Business Intelligence Analysis project demonstrates how raw e-commerce transaction data can be transformed into meaningful business insights using Microsoft Power BI. 
 Through data cleaning, preprocessing, exploratory data analysis, DAX calculations, and interactive dashboard development, the project examines important business dimensions, including sales performance, product categories, geographical distribution, order status, fulfilment methods, shipping services, and B2B versus B2C transactions. 
 The analysis provides a structured understanding of sales patterns and operational activities during the available reporting period. The interactive dashboards make it easier to monitor key performance indicators, compare business segments, identify areas requiring attention, and support data-driven decision-making. 
@@ -115,6 +118,7 @@ Although the dataset has limitations regarding customer identification, product 
 Overall, this project demonstrates the practical application of data analytics and business intelligence tools in transforming transactional data into actionable business information
 
 Future scope 
+
 You can make your project more impressive by explaining how it can be expanded. 
 Integrate additional months or years of sales data. 
 Add product cost and profit information.
