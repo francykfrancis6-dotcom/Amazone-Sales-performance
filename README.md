@@ -39,7 +39,7 @@ Project objectives
 
 Dataset description 
 
-Dataset information			Details
+Dataset information				Details
 
 Dataset name Amazon 			Sale Report 
 
@@ -88,30 +88,41 @@ Sales channel 				    Sales Channel
 Important observations from workbook: 
 
 •	12,792 records have zero quantity. 
+
 •	18,311 records have cancelled status. 
+
 •	Only 871 records have B2B = TRUE. 
+
 •	There are 128,808 records but 120,229 unique order IDs.
 
 Dashboard development
 
 •	Sales Overview
+
 •	Product and size
+
 •	Sales by Location
+
 •	Order and fulfilment
+
+
 
 Key business insights
 
-Insight to investigate 				Business importance
 
-Highest-revenue product category 		              Product strategy
-Lowest-revenue product category 		              Product improvement
- Highest-sales month 				Seasonal sales planning
+Insight to investigate 				    Business importance
+
+Highest-revenue product category 		Product strategy
+Lowest-revenue product category 		Product improvement
+ Highest-sales month 				    Seasonal sales planning
  Highest-performing state 				Regional strategy
  Highest-performing city 				Local market opportunities
- Cancellation rate 					Order management
- Amazon vs Merchant performance		               Fulfilment strategy
+ Cancellation rate 					    Order management
+ Amazon vs Merchant performance		    Fulfilment strategy
+
 
 Business recommendations
+
 
 Analysis finding				Possible recommendation                                                     
 High-performing category 			Maintain sufficient stock and monitor 
@@ -126,18 +137,29 @@ Fulfilment differences 			Review operational efficiency by fulfilment
 Shipping service differences 		Evaluate service-level performance
 B2B sales opportunities 			Explore business customer growth
 	
+
 Project limitations 
 
 Include these limitations: 
-1. The dataset covers approximately three months only. 
-2. Customer IDs are unavailable, preventing customer retention analysis. 
-3. Product cost information is unavailable, preventing profit calculation. 
-4. Delivery and dispatch dates are unavailable, preventing delivery-time analysis. 
-5. Inventory data is unavailable, preventing stock-level analysis. 
-6. Cancellation reasons are unavailable, limiting root-cause analysis. 
-7. The amount field includes records with different order statuses and should not automatically be treated as realized revenue.
+
+1. The dataset covers approximately three months only.
+   
+2. Customer IDs are unavailable, preventing customer retention analysis.
+   
+3. Product cost information is unavailable, preventing profit calculation.
+
+ 4.  Delivery and dispatch dates are unavailable, preventing delivery-time analysis.
+   
+ 5.  Inventory data is unavailable, preventing stock-level analysis.
+ 
+ 6. Cancellation reasons are unavailable, limiting root-cause analysis.
+     
+  7. The amount field includes records with different order statuses and should not automatically be treated as realized revenue.
+ 
+
 
 Conclusion 
+
 
 The Amazon Sales Performance and Business Intelligence Analysis project demonstrates how raw e-commerce transaction data can be transformed into meaningful business insights using Microsoft Power BI. 
 Through data cleaning, preprocessing, exploratory data analysis, DAX calculations, and interactive dashboard development, the project examines important business dimensions, including sales performance, product categories, geographical distribution, order status, fulfilment methods, shipping services, and B2B versus B2C transactions. 
